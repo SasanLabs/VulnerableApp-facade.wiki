@@ -5,7 +5,7 @@ As VulnerableApp-facade is a facade over the vulnerable applications. It exposes
 
 ### How is contract being used ?
 
-## Issues
+### Issues
 
 ### Future goals
 
