@@ -16,7 +16,6 @@ As VulnerableApp-facade is a facade over the vulnerable applications. It exposes
             {
                "Level":"LEVEL_1",
                "Variant":"UNSECURE",
-               "Description":"IP Address is passed in the URL parameter named \"ipaddress\"",
                "UriTemplate": ["/LEVEL_1/CI_Level1.js", "/LEVEL_1/CI_Level1.css", "/LEVEL_1/CI_Level1.html"],
                "Hints":[
                   {
