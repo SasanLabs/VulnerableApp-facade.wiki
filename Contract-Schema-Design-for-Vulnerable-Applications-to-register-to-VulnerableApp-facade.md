@@ -12,7 +12,7 @@ As VulnerableApp-facade is a facade over the vulnerable applications. It exposes
          "VulnerabilityTypes":[
             "COMMAND_INJECTION"
          ],
-         "Detailed Information":[
+         "LevelInformation":[
             {
                "Level":"LEVEL_1",
                "Variant":"UNSECURE",
