@@ -22,7 +22,6 @@ As VulnerableApp-facade is a facade over the vulnerable applications. It exposes
                      "VulnerabilityTypes":[
                         "COMMAND_INJECTION"
                      ],
-                     "CurlPayload":"Payload is not applicable for the attack vector.",
                      "Description":"\"ipaddress\" query param's value is directly executed."
                   }
                ]
