@@ -31,6 +31,7 @@ As VulnerableApp-facade is a facade over the vulnerable applications. It exposes
    ]
 }
 ```
+Below is the contract between VulnerableApplications and Facade.
 ```javascript
 export interface VulnerabilityType {
   /**
@@ -146,10 +147,6 @@ export interface ApplicationState {
  */
 export interface GlobalState {
   applicationData?: Array<ApplicationState>;
-  activeApplication?: string;
-  activeVulnerability?: string;
-  activeLevel?: string;
-  isSuccessfullyLoaded: boolean;
 }
 
 ```
